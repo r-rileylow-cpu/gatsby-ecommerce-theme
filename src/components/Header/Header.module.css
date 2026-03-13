@@ -26,21 +26,6 @@
     margin: 0 auto;
 }
 
-.headerMessageContainer {
-    background-color: var(--bg-grey);
-    padding: 8px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-.headerMessageContainer span {
-    font-weight: 500;
-    font-size: 12px;
-    line-height: 15px;
-    color: var(--grey-crumb);
-}
-
 .root .linkContainers {
     display: flex;
 }
