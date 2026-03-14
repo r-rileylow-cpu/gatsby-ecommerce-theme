@@ -1,7 +1,7 @@
 module.exports = {
   siteMetadata: {
-    title: `Gatsby Sydney Ecommerce Theme`,
-    siteUrl: `https://jamm.matter.design`,
+    title: `NWCP LTD | Bespoke Security for a Discerning Few`,
+    siteUrl: `https://nwcpltd.netlify.app`,
   },
   plugins: [],
 };
